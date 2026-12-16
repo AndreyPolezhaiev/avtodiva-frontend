@@ -17,10 +17,6 @@
     width: fit-content;
   }
 
-  &--analytics {
-    width: fit-content;
-  }
-
   border-collapse: separate;
   border-spacing: 0;
   margin: 0;
@@ -44,8 +40,6 @@
       &--car { width: vars.$table-head-cell-car-width; }
       &--student { width: vars.$table-head-cell-student-width; }
       &--phone { width: vars.$table-head-cell-phone-width; }
-      &--lessons { width: vars.$table-head-cell-lessons-width; }
-      &--profit { width: vars.$table-head-cell-profit-width; }
 
       &--description, &--link {
         width: auto;
@@ -130,15 +124,5 @@
 @include bp.down(sm) {
   .table {
     font-size: vars.$table-font-size-mobile;
-
-    &--analytics {
-      width: 100%;
-
-      .table__head__cell {
-        &--instructor, &--car { width: 40%; }
-        &--lessons { width: 25%; }
-        &--profit { width: 35%; }
-      }
-    }
   }
 }
